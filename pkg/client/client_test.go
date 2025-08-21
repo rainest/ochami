@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/OpenCHAMI/ochami/pkg/format"
+	"github.com/rainest/ochami/pkg/format"
 )
 
 func TestGetData(t *testing.T) {

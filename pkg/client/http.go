@@ -6,8 +6,8 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/format"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/format"
 )
 
 var (

@@ -11,7 +11,7 @@ import (
 	"github.com/vbauerster/mpb/v8"
 	"github.com/vbauerster/mpb/v8/decor"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
+	"github.com/rainest/ochami/internal/log"
 )
 
 var pollInterval int = 1

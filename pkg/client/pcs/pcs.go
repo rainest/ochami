@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"net/url"
 
-	"github.com/OpenCHAMI/ochami/pkg/client"
+	"github.com/rainest/ochami/pkg/client"
 )
 
 const (

@@ -2,7 +2,7 @@
 // the root directory of this source tree.
 package main
 
-import "github.com/OpenCHAMI/ochami/cmd"
+import "github.com/rainest/ochami/cmd"
 
 func main() {
 	cmd.Execute()

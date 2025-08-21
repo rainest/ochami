@@ -7,10 +7,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/internal/version"
-	"github.com/OpenCHAMI/ochami/pkg/discover"
-	"github.com/OpenCHAMI/ochami/pkg/format"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/internal/version"
+	"github.com/rainest/ochami/pkg/discover"
+	"github.com/rainest/ochami/pkg/format"
 )
 
 var (

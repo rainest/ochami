@@ -9,8 +9,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/config"
-	"github.com/OpenCHAMI/ochami/internal/log"
+	"github.com/rainest/ochami/internal/config"
+	"github.com/rainest/ochami/internal/log"
 )
 
 // configShow represents the config-show command

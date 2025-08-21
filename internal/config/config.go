@@ -17,7 +17,7 @@ import (
 	"github.com/knadh/koanf/v2"
 	"gopkg.in/yaml.v3"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
+	"github.com/rainest/ochami/internal/log"
 )
 
 type ServiceName string

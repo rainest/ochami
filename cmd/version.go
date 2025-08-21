@@ -8,7 +8,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/version"
+	"github.com/rainest/ochami/internal/version"
 )
 
 var output string

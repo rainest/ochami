@@ -7,9 +7,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/openchami/schemas/schemas"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/client/smd"
-	"github.com/OpenCHAMI/ochami/pkg/xname"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/client/smd"
+	"github.com/rainest/ochami/pkg/xname"
 )
 
 // NodeList is simply a list of Nodes. Data from a payload file is unmarshalled

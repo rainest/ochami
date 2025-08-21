@@ -7,8 +7,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/client/smd"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/client/smd"
 )
 
 // smdGetClient sets up the SMD client with the SMD base URI and certificates

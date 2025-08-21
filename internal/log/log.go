@@ -12,7 +12,7 @@ import (
 
 	"github.com/rs/zerolog"
 
-	"github.com/OpenCHAMI/ochami/internal/version"
+	"github.com/rainest/ochami/internal/version"
 )
 
 var (

@@ -9,8 +9,8 @@ import (
 	"github.com/OpenCHAMI/cloud-init/pkg/cistore"
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/client"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/client"
 )
 
 // cloudInitGroupSetCmd represents the "cloud-init group set" command

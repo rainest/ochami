@@ -7,7 +7,7 @@ import (
 
 	"github.com/OpenCHAMI/bss/pkg/bssTypes"
 
-	"github.com/OpenCHAMI/ochami/pkg/client"
+	"github.com/rainest/ochami/pkg/client"
 )
 
 const (

@@ -7,8 +7,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/client/pcs"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/client/pcs"
 )
 
 // pcsGetClient sets up the PCS client with the PCS base URI and certificates

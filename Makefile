@@ -11,7 +11,7 @@ SHELL   ?= /bin/sh
 INSTALL_PROGRAM ?= $(INSTALL) -Dm755
 INSTALL_DATA    ?= $(INSTALL) -Dm644
 
-IMPORT := github.com/OpenCHAMI/ochami/
+IMPORT := github.com/rainest/ochami/
 
 prefix      ?= /usr/local
 exec_prefix ?= $(prefix)

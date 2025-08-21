@@ -1,4 +1,4 @@
-module github.com/OpenCHAMI/ochami
+module github.com/rainest/ochami
 
 go 1.24.0
 

@@ -12,9 +12,9 @@ import (
 	"github.com/nikolalohinski/gonja"
 	"github.com/spf13/cobra"
 
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/pkg/client"
-	"github.com/OpenCHAMI/ochami/pkg/client/ci"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/pkg/client"
+	"github.com/rainest/ochami/pkg/client/ci"
 )
 
 // cloudInitGroupRenderCmd represents the "cloud-init group render" command

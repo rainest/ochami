@@ -14,10 +14,10 @@ import (
 	"strings"
 	"time"
 
-	oio "github.com/OpenCHAMI/ochami/internal/io"
-	"github.com/OpenCHAMI/ochami/internal/log"
-	"github.com/OpenCHAMI/ochami/internal/version"
-	"github.com/OpenCHAMI/ochami/pkg/format"
+	oio "github.com/rainest/ochami/internal/io"
+	"github.com/rainest/ochami/internal/log"
+	"github.com/rainest/ochami/internal/version"
+	"github.com/rainest/ochami/pkg/format"
 )
 
 var (
